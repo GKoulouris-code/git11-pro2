@@ -9,5 +9,11 @@ public class Main {
 
     }
 
-    public static int sum add(int a,  )
+    public static int sum add(int a, int b){
+        return a + b;
+    }
+
+    public static intsub(int a, int b){
+        return a - b;
+    }
 }
