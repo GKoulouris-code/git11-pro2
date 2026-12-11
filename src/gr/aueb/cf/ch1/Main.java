@@ -8,7 +8,7 @@ public class Main {
         //JavaScript
         System.out.println("Welcome to JavaScript programming.");
         System.out.println("Join us and learn Java programming.");
-    }
+        System.out.println("Im the best programmer");
 
 
     public static int sub(inta, int b) {
